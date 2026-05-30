@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Portal | Blood Bank</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-dark bg-danger shadow">
+        <div class="container-fluid">
+            <span class="navbar-brand mb-0 h1">🩸 LifeSaver Portal</span>
+            <div class="d-flex align-items-center">
+                <span class="navbar-text text-white me-4" id="client-name">Welcome, Client</span>
+                <button class="btn btn-light btn-sm text-danger fw-bold" id="logoutBtn">Log Out</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <div class="row text-center mb-4">
+            <div class="col">
+                <h2 class="fw-bold">How can we help you today?</h2>
+                <p class="text-muted">Select an option below to get started.</p>
+            </div>
+        </div>
+
+        <div class="row justify-content-center gap-4">
+            <div class="col-md-5">
+                <div class="card shadow-lg border-0 h-100 transition-hover">
+                    <img src="https://images.unsplash.com/photo-1615461066841-6116e61058f4?q=80&w=1000" class="card-img-top object-fit-cover" style="height: 200px;" alt="Donate Blood">
+                    <div class="card-body text-center p-4">
+                        <h3 class="fw-bold text-danger">Pledge to Donate</h3>
+                        <p class="mb-4">Schedule an appointment to donate blood and save up to three lives.</p>
+                        <button class="btn btn-danger btn-lg w-100" id="btn-donate">Make a Pledge</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-5">
+                <div class="card shadow-lg border-0 h-100">
+                    <img src="https://images.unsplash.com/photo-1584362917165-526a968579e8?q=80&w=1000" class="card-img-top object-fit-cover" style="height: 200px;" alt="Request Blood">
+                    <div class="card-body text-center p-4">
+                        <h3 class="fw-bold text-primary">Request Blood</h3>
+                        <p class="mb-4">Submit an urgent request for a specific blood type for a patient in need.</p>
+                        <button class="btn btn-primary btn-lg w-100" id="btn-request">Request Blood</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="client.js"></script>
+</body>
+</html>

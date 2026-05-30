@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Blood Bank | Staff Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-dark bg-danger">
+        <div class="container-fluid">
+            <span class="navbar-brand mb-0 h1">🩸 Blood Bank Management System</span>
+            <div>
+                <span class="navbar-text text-white me-3" id="user-name-display">Staff User</span>
+                <button class="btn btn-outline-light btn-sm" onclick="logout()">Log Out</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card shadow-sm">
+                    <div class="card-header bg-white">
+                        <h4 class="mb-0">Current Blood Inventory</h4>
+                        <button class="btn btn-sm btn-danger float-end" onclick="submitDonation()">+ Add New Donation</button>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-hover mt-3">
+                            <thead>
+                                <tr>
+                                    <th>Blood Group</th>
+                                    <th>Volume (ml)</th>
+                                    <th>Donation Date</th>
+                                    <th>Expiry Date</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="inventory-table-body">
+                                <tr>
+                                    <td colspan="5" class="text-center text-muted">Loading inventory from database...</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

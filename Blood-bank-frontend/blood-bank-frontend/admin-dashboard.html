@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Blood Bank</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-dark bg-dark shadow">
+        <div class="container-fluid">
+            <span class="navbar-brand mb-0 h1">Hospital Admin Portal</span>
+            <div class="d-flex align-items-center">
+                <span class="navbar-text text-white me-4" id="admin-name">Welcome, Admin</span>
+                <button class="btn btn-outline-light btn-sm" id="logoutBtn">Log Out</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <div class="row mb-4 text-center">
+            <div class="col-md-4">
+                <div class="card text-bg-primary shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Total Blood Bags</h5>
+                        <h2 id="total-bags">0</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-bg-warning shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Expiring Soon</h5>
+                        <h2 id="expiring-bags">0</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-bg-danger shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Expired / Unsafe</h5>
+                        <h2 id="expired-bags">0</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card shadow-sm">
+            <div class="card-header bg-white"><h5 class="mb-0">Master Inventory List</h5></div>
+            <div class="card-body">
+                <table class="table table-hover">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Blood Group</th>
+                            <th>Volume (ml)</th>
+                            <th>Donated</th>
+                            <th>Expires</th>
+                            <th>System Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="admin-table-body">
+                        <tr><td colspan="5" class="text-center">Loading master data...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
